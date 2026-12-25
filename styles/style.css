@@ -426,3 +426,10 @@ table.rank td.pt{min-width:170px;text-align:left}
   .ptbar i::after{transform:scaleX(var(--w))}
   .intro,.wipe{display:none}
 }
+@media (max-width:360px){
+  .stitle{font-size:2.6rem}
+}
+@media (max-width:560px){
+  .arena .facts b{font-size:clamp(1.4rem,6vw,2.1rem)}
+  .arena .facts span{font-size:.75rem;letter-spacing:.05em}
+}
